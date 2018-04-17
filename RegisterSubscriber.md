@@ -1,4 +1,4 @@
-'''xml
+```xml
 <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:syn="http://synerdocs.ru" xmlns:mid="http://schemas.datacontract.org/2004/07/Midway.ObjectModel" xmlns:arr="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
 	<soapenv:Header/>
 	<soapenv:Body>
@@ -55,4 +55,4 @@
 		</syn:RegisterSubscriber>
 	</soapenv:Body>
 </soapenv:Envelope>
-'''
+```
